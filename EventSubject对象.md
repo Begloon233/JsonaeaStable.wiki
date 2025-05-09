@@ -10,7 +10,7 @@ EventSubject = [timingGroup,class,index]
 **类标签（class）**：str类型。其值为这个事件的总类型，分为Camera、Scenecontrol、notes、timing四项。  
 **事件索引（index）**：int类型。该事件在其父列表中的索引。  
 
-举例：现有`[1,"note","200"]`EventSubject对象，该对象在铺面总字典的位置为：
+举例：现有`[1,"note",200]`EventSubject对象，该对象在铺面总字典的位置为：
 ```python
 {
     ...,
