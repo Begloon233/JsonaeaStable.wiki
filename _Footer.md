@@ -1,1 +1,1 @@
-→ [EventSubject对象](https://github.com/Begloon233/JsonaeaStable/wiki/EventSubject%E5%AF%B9%E8%B1%A1)
+# → [EventSubject对象](https://github.com/Begloon233/JsonaeaStable/wiki/EventSubject%E5%AF%B9%E8%B1%A1)
