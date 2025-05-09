@@ -1,1 +1,2 @@
-# → [EventSubject对象](https://github.com/Begloon233/JsonaeaStable/wiki/EventSubject%E5%AF%B9%E8%B1%A1)
+### → [EventSubject对象](https://github.com/Begloon233/JsonaeaStable/wiki/EventSubject%E5%AF%B9%E8%B1%A1)
+### → [函数与全局变量](https://github.com/Begloon233/JsonaeaStable/wiki/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%85%A8%E5%B1%80%E5%8F%98%E9%87%8F)
